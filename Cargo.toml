@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2024"
 description = "Sleep to specified `jiff::Timestamp` in tokio"
 license = "MIT OR Apache-2.0"
+repository = "https://github.com/loiiusi/jiff-sleep"
 
 [dependencies]
 jiff = { version = "1.0.3", default-features = false }
